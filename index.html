@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bons Plans - La Tunisie</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="carousel">
+        <div class="carousel__slide carousel__slide--active">
+          <div
+            class="carousel__bg"
+            style="background-image: url('images/tunisie1.jpg')"
+          ></div>
+          <div class="carousel__overlay"></div>
+        </div>
+        <div class="carousel__slide">
+          <div
+            class="carousel__bg"
+            style="background-image: url('images/tunisie2.webp')"
+          ></div>
+          <div class="carousel__overlay"></div>
+        </div>
+        <div class="carousel__slide">
+          <div
+            class="carousel__bg"
+            style="background-image: url('images/tunisie3.avif')"
+          ></div>
+          <div class="carousel__overlay"></div>
+        </div>
+        <div class="carousel__slide">
+          <div
+            class="carousel__bg"
+            style="background-image: url('images/tunisie4.avif')"
+          ></div>
+          <div class="carousel__overlay"></div>
+        </div>
+        <div class="carousel__slide">
+          <div
+            class="carousel__bg"
+            style="background-image: url('images/tunisie5.jpg')"
+          ></div>
+          <div class="carousel__overlay"></div>
+        </div>
+        <div class="carousel__slide">
+          <div
+            class="carousel__bg"
+            style="background-image: url('images/tunisie6.jpg')"
+          ></div>
+          <div class="carousel__overlay"></div>
+        </div>
+        <div class="carousel__slide">
+          <div
+            class="carousel__bg"
+            style="background-image: url('images/tunisie7.jpg')"
+          ></div>
+          <div class="carousel__overlay"></div>
+        </div>
+      </div>
+
+      <header class="header">
+        <div class="logo">
+          <div class="bons_plans">Bons Plans</div>
+          <div class="la">La</div>
+          <div class="tunisie">Tunisie</div>
+        </div>
+        <nav class="nav">
+          <a href="#home" class="nav__link">Accueil</a>
+          <a href="#about" class="nav__link">À propos</a>
+          <a href="#partners" class="nav__link">Destinations</a>
+          <a href="#contact" class="nav__link">Contact</a>
+        </nav>
+      </header>
+
+      <div class="hero__content">
+        <h1 class="hero__title">Découverte rendue unique par vous</h1>
+        <p class="hero__tagline">Des expériences nées de vos passions</p>
+        <button
+          class="btn btn--primary"
+          onclick="document.getElementById('contactModal').classList.add('modal--active')"
+        >
+          CONTACTEZ-NOUS
+        </button>
+      </div>
+
+      <button class="carousel__nav carousel__nav--prev" id="prevBtn">‹</button>
+      <button class="carousel__nav carousel__nav--next" id="nextBtn">›</button>
+
+      <div class="carousel__indicators" id="indicators"></div>
+      <div class="carousel__progress" id="progressBar"></div>
+
+      <div
+        class="scroll-indicator"
+        onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})"
+      >
+        <p class="scroll-indicator__text">DÉFILEZ POUR COMMENCER</p>
+        <div class="scroll-indicator__arrow"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section--about" id="about">
+      <div class="section__text">
+        <div class="section__label">À propos</div>
+        <div class="section__line"></div>
+        <div class="section__content">
+          <h2 class="section__title">Bienvenue</h2>
+          <h3 class="section__subtitle">
+            Votre compagnon de voyage, entre histoire, hospitalité et merveilles
+            de Tunisie !
+          </h3>
+          <p class="section__description">
+            Passionnée par la découverte et le partage des plus belles adresses
+            en Tunisie, on met en lumière les hôtels et restaurants qui méritent
+            d'être vécus, pas seulement visités.
+          </p>
+          <p class="section__description">
+            À travers nos sélections, on aide chacun à trouver le lieu parfait,
+            que ce soit pour se détendre, savourer ou explorer.
+          </p>
+          <a href="#contact" class="btn btn--secondary">CONTACTEZ-NOUS</a>
+        </div>
+      </div>
+      <div class="section__media">
+        <img
+          src="images/tunisie8.webp"
+          alt="Tunisia"
+          style="width: 100%; border-radius: 10px; height: 530px"
+        />
+      </div>
+    </section>
+
+    <!-- Destinations Section avec Carte Interactive -->
+    <section class="section section--partners" id="partners">
+      <div class="section__media">
+        <img
+          src="images/map1.gif"
+          id="tunisia-map-img"
+          usemap="#tunisia-map"
+          alt="Carte de la Tunisie"
+        />
+
+        <map name="tunisia-map">
+          <!-- JENDOUBA -->
+          <area
+            shape="poly"
+            coords="142,101,168,86,165,72,183,66,182,54,193,54,201,49,207,62,204,68,211,75,211,83,213,100,197,109,178,110,161,117,158,104"
+            href="jendouba.html"
+            alt="Jendouba"
+            title="Jendouba"
+          />
+
+          <!-- BIZERTE -->
+          <area
+            shape="poly"
+            coords="216,35,265,13,279,14,274,22,278,33,283,22,296,22,310,28,289,52,277,51,239,78,239,61"
+            href="bizerte.html"
+            alt="Bizerte"
+            title="Bizerte"
+          />
+
+          <!-- TUNIS -->
+          <area
+            shape="poly"
+            coords="293,74,300,62,317,59,310,69,306,79,299,82"
+            href="tunis.html"
+            alt="Tunis"
+            title="Tunis"
+          />
+
+          <!-- ARIANA -->
+          <area
+            shape="poly"
+            coords="290,58,308,35,308,49,314,56,309,60,304,60,297,62"
+            href="ariana.html"
+            alt="Ariana"
+            title="Ariana"
+          />
+
+          <!-- MANOUBA -->
+          <area
+            shape="poly"
+            coords="256,66,272,60,277,52,291,56,292,63,299,64,292,72,298,81,291,83,283,91,272,78"
+            href="manouba.html"
+            alt="Manouba"
+            title="Manouba"
+          />
+
+          <!-- BEN AROUS -->
+          <area
+            shape="poly"
+            coords="295,87,312,72,323,79,321,94,318,101,314,103"
+            href="ben-arous.html"
+            alt="Ben Arous"
+            title="Ben Arous"
+          />
+
+          <!-- NABEUL -->
+          <area
+            shape="poly"
+            coords="325,79,335,74,339,64,348,62,365,50,374,41,382,61,366,80,357,102,338,111,321,112,318,102,321,93"
+            href="nabeul.html"
+            alt="Nabeul"
+            title="Nabeul"
+          />
+
+          <!-- ZAGHOUAN -->
+          <area
+            shape="poly"
+            coords="270,106,280,93,284,96,291,84,297,90,302,91,307,99,312,101,318,103,321,125,313,128,311,133,297,143,294,148,272,140,268,128,261,126,269,116"
+            href="zaghouan.html"
+            alt="Zaghouan"
+            title="Zaghouan"
+          />
+
+          <!-- BÉJA -->
+          <area
+            shape="poly"
+            coords="202,48,217,33,218,41,224,44,227,52,231,57,240,64,240,79,255,66,270,79,280,91,270,103,257,108,244,104,233,115,221,112,214,103,216,91,211,81,211,73,206,67,208,59"
+            href="beja.html"
+            alt="Béja"
+            title="Béja"
+          />
+
+          <!-- KEF -->
+          <area
+            shape="poly"
+            coords="160,115,181,109,195,111,203,106,207,115,207,121,213,127,213,135,221,141,220,154,215,160,211,173,212,180,185,173,178,178,176,184,164,183,159,186,150,173"
+            href="kef.html"
+            alt="Kef"
+            title="Kef"
+          />
+
+          <!-- SILIANA -->
+          <area
+            shape="poly"
+            coords="207,104,218,111,234,114,244,104,259,109,270,105,269,116,260,123,267,130,272,138,251,160,250,171,252,176,244,179,233,180,245,198,237,200,223,189,211,186,214,163,223,152,222,140,213,134,212,126,207,118"
+            href="siliana.html"
+            alt="Siliana"
+            title="Siliana"
+          />
+
+          <!-- SOUSSE -->
+          <area
+            shape="poly"
+            coords="320,111,326,113,335,113,330,127,330,143,334,147,339,161,346,169,343,178,342,184,336,188,332,195,333,200,340,201,335,210,324,200,315,193,305,166,313,148,308,142,309,135,314,128,321,125"
+            href="sousse.html"
+            alt="Sousse"
+            title="Sousse"
+          />
+
+          <!-- MONASTIR -->
+          <area
+            shape="poly"
+            coords="346,169,351,173,357,171,359,180,373,186,374,193,360,202,355,206,350,201,342,202,333,201,334,193,339,185,343,182"
+            href="monastir.html"
+            alt="Monastir"
+            title="Monastir"
+          />
+
+          <!-- MAHDIA -->
+          <area
+            shape="poly"
+            coords="315,192,319,200,326,201,333,210,341,204,348,202,354,208,370,195,379,197,377,205,376,216,380,223,384,226,374,241,366,234,359,235,355,222,349,229,339,227,337,233,325,240,309,235,305,222,305,210,311,202,308,196"
+            href="mahdia.html"
+            alt="Mahdia"
+            title="Mahdia"
+          />
+
+          <!-- KAIROUAN -->
+          <area
+            shape="poly"
+            coords="273,141,294,150,305,136,307,142,312,147,304,164,314,191,307,195,309,205,304,213,308,232,300,239,295,245,288,231,269,232,262,223,255,221,250,213,250,204,234,180,246,179,253,175,251,159"
+            href="kairouan.html"
+            alt="Kairouan"
+            title="Kairouan"
+          />
+
+          <!-- KASSERINE -->
+          <area
+            shape="poly"
+            coords="158,189,165,183,176,186,181,176,186,172,210,180,211,186,222,190,236,201,222,219,230,226,230,236,235,241,233,246,214,255,215,262,175,286,155,276,151,257,167,224,156,220,155,207,161,201"
+            href="kasserine.html"
+            alt="Kasserine"
+            title="Kasserine"
+          />
+
+          <!-- SIDI BOUZID -->
+          <area
+            shape="poly"
+            coords="205,270,215,263,213,256,233,248,236,240,230,236,230,227,223,218,237,200,249,201,249,211,253,217,254,222,267,230,275,233,287,231,292,243,295,248,282,286,290,294,295,296,285,306,277,312,268,315,269,321,256,321,254,312,247,301,236,297,232,289,231,280,215,280"
+            href="sidi-bouzid.html"
+            alt="Sidi Bouzid"
+            title="Sidi Bouzid"
+          />
+
+          <!-- SFAX -->
+          <area
+            shape="poly"
+            coords="269,322,269,315,280,310,284,303,295,297,283,288,296,246,302,236,314,236,323,240,337,233,339,226,346,227,355,222,358,235,365,232,366,237,376,243,367,251,362,267,354,277,348,285,342,288,339,295,329,299,320,306,311,312,299,320,294,330,283,329"
+            href="sfax.html"
+            alt="Sfax"
+            title="Sfax"
+          />
+
+          <!-- GAFSA -->
+          <area
+            shape="poly"
+            coords="152,277,174,286,203,268,208,277,214,280,228,279,231,290,237,293,236,298,250,306,254,322,179,343,157,340,156,332,144,330,135,317,139,298,147,289"
+            href="gafsa.html"
+            alt="Gafsa"
+            title="Gafsa"
+          />
+
+          <!-- TOZEUR -->
+          <area
+            shape="poly"
+            coords="136,299,136,316,144,330,156,333,158,340,180,343,164,363,143,379,120,399,108,403,91,367,94,343,100,329,112,326,116,307"
+            href="tozeur.html"
+            alt="Tozeur"
+            title="Tozeur"
+          />
+
+          <!-- GABÈS -->
+          <area
+            shape="poly"
+            coords="231,331,252,326,268,321,272,327,283,330,293,329,296,352,314,373,327,382,312,406,302,408,288,419,268,418,262,406,252,398,259,388,239,376,231,356,232,345,237,337"
+            href="gabes.html"
+            alt="Gabès"
+            title="Gabès"
+          />
+
+          <!-- KEBILI -->
+          <area
+            shape="poly"
+            coords="109,406,130,393,156,371,173,356,181,342,231,330,232,336,238,337,231,343,232,361,237,369,237,375,257,388,252,398,261,405,264,415,272,423,284,425,284,438,286,445,291,447,285,450,287,460,282,469,287,478,269,465,242,477,158,492,156,464,139,435,134,436,121,428,113,428,108,421"
+            href="kebili.html"
+            alt="Kebili"
+            title="Kebili"
+          />
+
+          <!-- MEDENINE -->
+          <area
+            shape="poly"
+            coords="268,419,297,414,324,392,328,383,348,378,355,359,375,364,368,388,380,403,387,427,416,429,413,477,421,488,412,505,387,514,398,503,390,502,376,438,336,430,333,422,285,440,285,425"
+            href="medenine.html"
+            alt="Medenine"
+            title="Medenine"
+          />
+
+          <!-- TATAOUINE -->
+          <area
+            shape="poly"
+            coords="159,492,268,465,287,476,287,441,330,424,336,429,372,438,388,500,396,505,388,513,343,547,332,565,323,563,300,587,314,649,284,694,256,705,220,536"
+            href="tataouine.html"
+            alt="Tataouine"
+            title="Tataouine"
+          />
+        </map>
+      </div>
+      <div class="section__text section__text--right">
+        <div class="section__label section__label--right">Destinations</div>
+        <div class="section__line section__line--right"></div>
+        <div class="section__content">
+          <h2 class="section__title">Découvrez les Trésors de la Tunisie</h2>
+          <p class="section__description">
+            Des plages dorées du nord aux dunes majestueuses du Sahara, en
+            passant par les sites archéologiques millénaires.
+          </p>
+          <p class="section__tagline">Votre voyage sur mesure en Tunisie!</p>
+          <p class="section__description">
+            Explorez nos 24 gouvernorats, chacun avec son caractère unique, sa
+            culture riche et ses paysages époustouflants.
+          </p>
+          <p
+            class="section__description"
+            style="
+              margin-top: 30px;
+              font-style: italic;
+              color: var(--beige-dark);
+              font-weight: 600;
+            "
+          >
+            <i class="fas fa-hand-pointer"></i> Cliquez sur un gouvernorat pour
+            découvrir ses merveilles !
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="cta-section" id="contact">
+      <div class="cta-section__bg"></div>
+      <div class="cta-section__content">
+        <h2 class="cta-section__title">CONTACTEZ-NOUS</h2>
+        <p class="cta-section__description">
+          Notre équipe est disponible 24h/24 et 7j/7 pour répondre à toutes vos
+          questions et vous aider à planifier votre voyage de rêve en Tunisie.
+          <br />Cliquer pour nous contacter.
+        </p>
+        <button class="btn btn--primary" id="openContactBtn">
+          NOUS CONTACTER
+        </button>
+      </div>
+    </section>
+
+    <!-- Modal Contact -->
+    <div class="modal" id="contactModal">
+      <div class="modal__container">
+        <div class="modal__header">
+          <h2 class="modal__title">Formulaire de Contact</h2>
+          <button class="modal__close" id="closeContactBtn">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+        <div class="modal__body">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="nom">Nom *</label>
+              <input type="text" id="nom" name="nom" required />
+            </div>
+            <div class="form-group">
+              <label for="prenom">Prénom *</label>
+              <input type="text" id="prenom" name="prenom" required />
+            </div>
+            <div class="form-group">
+              <label for="telephone">Téléphone *</label>
+              <input type="tel" id="telephone" name="telephone" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form-group">
+              <label for="commentaire">Commentaire *</label>
+              <textarea
+                id="commentaire"
+                name="commentaire"
+                rows="5"
+                required
+              ></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn--primary">Envoyer</button>
+              <button type="reset" class="btn btn--secondary">
+                Réinitialiser
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="footer-logo">Bons Plans</div>
+          <p class="footer-tagline">
+            Nous créons des voyages inoubliables, à la hauteur de vos rêves.
+          </p>
+        </div>
+        <div class="footer-social">
+          <a href="https://facebook.com/" class="social-icon"
+            ><i class="fab fa-facebook-f"></i
+          ></a>
+          <a href="https://twitter.com/" class="social-icon"
+            ><i class="fab fa-x-twitter"></i
+          ></a>
+          <a href="https://instagram.com/" class="social-icon"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="https://pinterest.com/" class="social-icon"
+            ><i class="fab fa-pinterest-p"></i
+          ></a>
+        </div>
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#partners">Destinations</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Contact</h3>
+          <ul class="footer-links">
+            <li>
+              <a href="mailto:bonsplans@gmail.com">bonsplans@gmail.com</a>
+            </li>
+            <li><a href="tel:+21696876291">+216 96 87 62 91</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Bons Plans. Tous droits réservés.</p>
+      </div>
+    </footer>
+
+    <script>
+      // CAROUSEL UNIQUEMENT
+      const slides = document.querySelectorAll(".carousel__slide");
+      const indicators = document.getElementById("indicators");
+      const progressBar = document.getElementById("progressBar");
+      const prevBtn = document.getElementById("prevBtn");
+      const nextBtn = document.getElementById("nextBtn");
+
+      let currentSlide = 0;
+      let autoplayInterval;
+      let progressInterval;
+      const AUTOPLAY_DELAY = 5000;
+      const PROGRESS_UPDATE = 50;
+
+      slides.forEach((_, index) => {
+        const indicator = document.createElement("div");
+        indicator.classList.add("carousel__indicator");
+        if (index === 0) indicator.classList.add("carousel__indicator--active");
+        indicator.addEventListener("click", () => goToSlide(index));
+        indicators.appendChild(indicator);
+      });
+
+      const indicatorDots = document.querySelectorAll(".carousel__indicator");
+
+      function goToSlide(index) {
+        slides[currentSlide].classList.remove("carousel__slide--active");
+        indicatorDots[currentSlide].classList.remove(
+          "carousel__indicator--active"
+        );
+        currentSlide = index;
+        slides[currentSlide].classList.add("carousel__slide--active");
+        indicatorDots[currentSlide].classList.add(
+          "carousel__indicator--active"
+        );
+        resetAutoplay();
+      }
+
+      function nextSlide() {
+        goToSlide((currentSlide + 1) % slides.length);
+      }
+
+      function prevSlide() {
+        goToSlide((currentSlide - 1 + slides.length) % slides.length);
+      }
+
+      function updateProgress() {
+        let progress = 0;
+        progressInterval = setInterval(() => {
+          progress += (PROGRESS_UPDATE / AUTOPLAY_DELAY) * 100;
+          progressBar.style.width = progress + "%";
+          if (progress >= 100) {
+            clearInterval(progressInterval);
+          }
+        }, PROGRESS_UPDATE);
+      }
+
+      function resetAutoplay() {
+        clearInterval(autoplayInterval);
+        clearInterval(progressInterval);
+        progressBar.style.width = "0%";
+        updateProgress();
+        autoplayInterval = setInterval(nextSlide, AUTOPLAY_DELAY);
+      }
+
+      prevBtn.addEventListener("click", prevSlide);
+      nextBtn.addEventListener("click", nextSlide);
+      resetAutoplay();
+
+      // MODAL UNIQUEMENT
+      const contactModal = document.getElementById("contactModal");
+      const openContactBtn = document.getElementById("openContactBtn");
+      const closeContactBtn = document.getElementById("closeContactBtn");
+      const contactForm = document.getElementById("contactForm");
+
+      openContactBtn.addEventListener("click", () => {
+        contactModal.classList.add("modal--active");
+      });
+
+      closeContactBtn.addEventListener("click", () => {
+        contactModal.classList.remove("modal--active");
+      });
+
+      contactModal.addEventListener("click", (e) => {
+        if (e.target === contactModal) {
+          contactModal.classList.remove("modal--active");
+        }
+      });
+
+      contactForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        alert("Merci pour votre message ! Nous vous contacterons bientôt.");
+        contactForm.reset();
+        contactModal.classList.remove("modal--active");
+      });
+    </script>
+  </body>
+</html>
